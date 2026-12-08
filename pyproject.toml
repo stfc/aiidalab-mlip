@@ -8,6 +8,7 @@ version = "0.1.1"
 authors = [
     {name = "Jacob Wilkins", email = "jacob.wilkins@stfc.ac.uk"},
     {name = "Jessica Gould"},
+    {name = "Elliott Kasoar"},
     {name = "Alin M. Elena"}
 ]
 description = "Run MLIPs through AiiDALab."
